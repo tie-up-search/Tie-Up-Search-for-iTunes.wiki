@@ -26,7 +26,7 @@
 
 最初に『iTunes』アプリが起動中の場合は、アプリを終了させてください。
 
-[Tie-Up-Search-Mac-iTunes-0.02.zip](https://dl.dropbox.com/s/otn8gcs6wttbjw5/Tie-Up-Search-Mac-iTunes-0.02.zip?dl=0) 
+[Tie-Up-Search-Mac-iTunes-0.03.zip](https://dl.dropbox.com/s/8q9hntcihiw1r82/Tie-Up-Search-Mac-iTunes-0.03.zip?dl=0) 
 
 上記のURLからMac版iTunes用のアプリをダウンロードし、zipファイルを解凍します。
 
